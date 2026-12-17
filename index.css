@@ -1,0 +1,318 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+   body{
+     font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: white;
+    color:black;
+   }
+   /* }navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 10px 5%;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    height: 100px;
+}
+nav img {
+    width: 100px;
+    height: 80px;
+    border-radius: 50%;
+}
+.navbar .nav-link {
+    color: #17252a;
+    font-weight: 600;
+    margin: 0 10px;
+    position: relative;
+}
+
+.navbar .nav-link:hover {
+    color: #b8872e;
+}
+.visitor-counter {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 2px;
+    background-color:black;
+    color: white;
+    border-radius: 15px;
+    width: 120px;
+    height: 80px;
+       margin: 50px auto;
+    text-align: center;
+    border: 1px solid rgba(212, 166, 74, 0.4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+.visitor-counter h6 {
+    color: #f4f7f8;
+    font-size: 12px;
+}
+.visitor-counter h3 {
+     color: #b8872e;
+     font-size: 30px;
+}
+/* banner */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    min-height: 500px;
+    overflow: hidden;
+    background: #17252a;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner::before {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0.55)
+    );
+    z-index: 1;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+.banner-text h1 {
+    color: white;
+    font-size: clamp(45px, 7vw, 85px);
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.7);
+    margin-bottom: 10px;
+}
+.banner-text h2 {
+    font-size: clamp(20px, 3vw, 35px);
+    color:  #b8872e;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+.banner-text p {
+    font-size: 19px;
+    color: #fff;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.banner a {
+    color: white;
+    text-decoration: none;
+}
+
+.banner button {
+    margin-top: 25px;
+    padding: 13px 35px;
+    background: #b8872e;
+    border-radius: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.banner button:hover {
+    background: transparent;
+    border-color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+h1 {
+    color:#b8872e ;
+    font-size: clamp(28px, 4vw, 45px);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+     margin: 25px;
+}
+/* main */
+#alpine {
+    padding-top: 65px;
+    padding-bottom: 45px;
+}
+
+#alpine .row {
+    margin-top: 25px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+#alpine .col-md-6 {
+    padding: 20px;
+    font-size: 16px;
+    line-height: 2;
+    text-align: justify;
+}
+
+#alpine video {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid rgba(212, 166, 74, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#alpine video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+/* cards */
+
+#cardsParent {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 50px 25px;
+    align-items: stretch;
+}
+#card {
+    background: #f7f8f6;
+    color: #263238;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    padding: 15px;
+    margin: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s ease;
+}
+
+#card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.5);
+}
+
+#card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+#card h2,
+#card h3 {
+    color: #b8872e;
+    font-size: 22px;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+#card p {
+    color: black;
+    font-size: 14px;
+    line-height: 1.7;
+}
+#card button {
+    width: 100%;
+    padding: 12px;
+    color: black;
+    background: #b8872e;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#card button:hover {
+    color: #c99b43;
+    background-color: black;
+}
+/* carousel */
+.mySwiper {
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+.swiperslide {
+    background-position: center;
+    background-size: cover;
+    width: 300px;
+    height: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid rgba(212, 166, 74, 0.7);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.swiperslide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+@media screen and (max-width: 991px) {
+
+    #cardsParent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 35px 20px;
+    }
+
+    #card {
+        width: 100%;
+    }
+    .navbar-collapse {
+        background-color: white;
+    }
+    .navbar-collapse .nav-link:hover {
+        color: #b8872e !important;
+        background-color: #f5f5f5;
+        border-radius: 5px;
+    }
+}
+/* geo location */
+.location-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    margin: 30px auto;
+    margin-top: 75px;
+}
+
+.location-box button {
+    background: #b8872e;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.location-box button:hover {
+    background: black;
+    color: #b8872e;
+
+}

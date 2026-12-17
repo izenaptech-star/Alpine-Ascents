@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+   body{
+     font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: white;
+    color:black;
+   }
+   /* navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 10px 5%;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    height: 100px;
+}
+nav img {
+    width: 100px;
+    height: 80px;
+    border-radius: 50%;
+}
+.navbar .nav-link {
+    color: #17252a;
+    font-weight: 600;
+    margin: 0 10px;
+    position: relative;
+}
+
+.navbar .nav-link:hover {
+    color: #b8872e;
+}
+.visitor-counter {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 2px;
+    background-color:black;
+    color: white;
+    border-radius: 15px;
+    width: 120px;
+    height: 80px;
+       margin: 50px auto;
+    text-align: center;
+    border: 1px solid rgba(212, 166, 74, 0.4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+.visitor-counter h6 {
+    color: #f4f7f8;
+    font-size: 12px;
+}
+.visitor-counter h3 {
+     color: #b8872e;
+     font-size: 30px;
+}
+h1 {
+    color:#b8872e ;
+    font-size: clamp(28px, 4vw, 45px);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    margin: 25px;
+}
+@media  screen and (max-width : 991px){
+        .navbar-collapse {
+        background-color: white;
+    }
+    .navbar-collapse .nav-link:hover {
+        color: #b8872e !important;
+        background-color: #f5f5f5;
+        border-radius: 5px;
+    }
+    
+}
+.col-md-6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.col-md-6 img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: 0.3s ease;
+}
+.col-md-6 img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(229,185,92,0.3);
+}
+.col-md-6 h4 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.guidelines-section {
+    margin: 30px 0 80px;
+}
+
+.col-md-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.col-md-4 img {
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: #b8872e;
+}
+/* form */
+
+.form-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px #b8872e;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-heading span {
+    color: #b8872e;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.form-heading h1 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.form-heading p {
+    line-height: 1.6;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    color: #263238;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.registration-section button {
+    width: 100%;
+    padding: 15px;
+    color: #b8872e;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .form-container {
+        padding: 25px 18px;
+    }
+
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-heading h1 {
+        font-size: 27px;
+    }
+
+}
+/* geo location */
+.location-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    margin: 30px auto;
+    margin-top: 75px;
+}
+
+.location-box button {
+    background: #b8872e;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.location-box button:hover {
+    background: black;
+    color: #b8872e;
+
+}
