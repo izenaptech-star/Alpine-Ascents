@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Alpine Ascents, Alpine, Ascents, Climbing, Mountains">
+    <meta name="description" content="A destionation for exploring mountain adventures">
+    <meta name="author" content="Muhammad Izen Ali">
+    <title>Alpine Ascents</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top" id="navbar">
+</nav>
+<!-- banner -->
+<div class="banner" id="banner">
+    <img src="Images/banner.jpg" alt="Mountain">
+    <div class="banner-text">
+        <h1>Alpine Ascents</h1>
+        <h2>Unparalled Mountain Adventures</h2>
+        <p>Getting to the top is optional. Getting down is mandatory.</p>
+        <button class="btn btn-dark"><a href="explore.html">Exlpore Now</a></button>
+    </div>
+</div>
+<!-- main -->
+ <div class="container" id="alpine">
+    <h1>What is Alpine Ascents?</h1><br><br>
+    <div class="row">
+        <div class="col-md-6 d-flex justify-content-center align-items-center">Alpine Ascents is a leader in the Mountaineering and Climbing industry and has been instrumental in setting guiding standards in the international climbing community. Our mission and goals are simple: by using the best climbing talent in the country, we offer the opportunity for climbers at all levels to achieve their personal aspirations through quality, challenging, safe and fun expeditions. Unparalleled mountain adventures are what we do.</div><br>
+        <div class="col-md-6">
+           <video controls width="100%">
+            <source src="Images/video1.mp4" type="video/mp4">
+            </video>    
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-6">
+            <video controls width="100%">
+                <source src="Images/video2.mp4" type="video/mp4"><br>
+            </video>
+        </div>
+        <div class="col-md-6 d-flex justify-content-center align-items-center text-justify">
+            Mountaineering, also called mountain climbing, the sport of attaining, or attempting to attain, high points in mountainous regions, mainly for the pleasure of the climb. Although the term is often loosely applied to walking up low mountains that offer only moderate difficulties, it is more properly restricted to climbing in localities where the terrain and weather conditions present such hazards that, for safety, a certain amount of previous experience will be found necessary. For the untrained, mountaineering is a dangerous pastime.
+        </div><br>
+    </div>
+ </div><br>
+ <!-- cards -->
+  <h1>Features</h1><br>
+     <div id="cardsParent">
+    </div>
+  <!-- Carousel -->
+<div class="container my-5">
+    <h1 class=" mb-4">Gallery</h1>
+    <swiper-container
+        class="mySwiper"
+        pagination="true"
+        effect="coverflow"
+        grab-cursor="true"
+        centered-slides="true"
+        slides-per-view="auto">
+
+        <swiper-slide class="swiperslide">
+            <img src="Images/gallery1.jpg" alt="Mountain 1">
+        </swiper-slide>
+
+        <swiper-slide class="swiperslide">
+            <img src="Images/gallery2.jpg" alt="Mountain 2">
+        </swiper-slide>
+
+        <swiper-slide class="swiperslide">
+            <img src="Images/gallery3.jpg" alt="Mountain 3">
+        </swiper-slide>
+
+        <swiper-slide class="swiperslide">
+            <img src="Images/gallery4.jpg" alt="Mountain 4">
+        </swiper-slide>
+
+        <swiper-slide class="swiperslide">
+            <img src="Images/gallery5.jpg" alt="Mountain 5">
+        </swiper-slide>
+
+    </swiper-container>
+</div>
+<!-- geo location -->
+<div class="location-box">
+    <h3>Visitor Location</h3>
+    <p id="location">Getting your location...</p>
+    <button onclick="getLocation()">Get My Location</button>
+</div>
+ <!-- Footer -->
+<footer class="text-center" id="footer">
+</footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+<script src="navfoot.js"></script>
+<script src="index.js"></script>
+<script src="geolocation.js"></script>
+</html>
